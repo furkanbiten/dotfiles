@@ -2,7 +2,7 @@
 draw_bold_text_with_bright_colors = true
 
 [env]
-term = "xterm-256color"
+TERM = "xterm-256color"
 
 [colors.bright]
 black = "0x666666"
@@ -119,7 +119,6 @@ y = 0
 
 [general]
 live_config_reload = true
-working_directory = "None"
 
 [[keyboard.bindings]]
 key = "Return"
